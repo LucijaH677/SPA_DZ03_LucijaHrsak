@@ -1,0 +1,3 @@
+﻿  Source.cpp
+C:\Users\lucij\Desktop\Lucija ponovo ide na fakultet\2 semestar\SPA\DZ_03\LucijaHrsak_DomacaZadaca03\Task2\Source.cpp(103,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Task2.vcxproj -> C:\Users\lucij\Desktop\Lucija ponovo ide na fakultet\2 semestar\SPA\DZ_03\LucijaHrsak_DomacaZadaca03\x64\Debug\Task2.exe
